@@ -71,6 +71,7 @@
       "bounded-generative-ui",
       "deslop",
       "deslop-ui",
+      "design-system-craft",
       "find-animation-opportunities",
       "fit-surface",
       "polish-animations",
@@ -184,6 +185,10 @@
     ],
     "telemetry-anomalies": [
       "telemetry-contract"
+    ],
+    "design-system-craft": [
+      "web-app-design",
+      "fit-surface"
     ],
     "web-app-design": [
       "ui-motion",

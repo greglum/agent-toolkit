@@ -29,6 +29,7 @@ references and tools it needs. Extra runtime tools are listed in its `compatibil
 | [`delete-first`](../skills/delete-first/SKILL.md) | Remove dead code and overbuilt layers in the requested scope using blind refutation. | Automatic |
 | [`deslop`](../skills/deslop/SKILL.md) | Edit prose and interface copy for AI writing patterns while preserving meaning. | Automatic |
 | [`deslop-ui`](../skills/deslop-ui/SKILL.md) | Review and improve repetitive layouts, generic copy, and other AI-looking UI patterns. | Automatic |
+| [`design-system-craft`](../skills/design-system-craft/SKILL.md) | Design System Craft by Greg Lum. Make shareable palettes, fonts, and theme files. | Automatic |
 | [`diagram-design`](../skills/diagram-design/SKILL.md) | Create or redraw static diagrams or searchable graph maps with tracing, comparison, and export. | Automatic |
 | [`distribution-draft`](../skills/distribution-draft/SKILL.md) | Prepare source-backed LinkedIn and X drafts for human review; never posts them. | By name |
 | [`docs-sync`](../skills/docs-sync/SKILL.md) | Audit or update project documentation against current source, commands, plans, and ownership. | Automatic |
